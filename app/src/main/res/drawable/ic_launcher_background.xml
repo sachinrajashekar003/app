@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#8B5E3C"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- Wood grain lines -->
+    <path
+        android:strokeColor="#7A5230"
+        android:strokeWidth="1.5"
+        android:pathData="M10,30 Q54,25 98,30"
+        android:fillColor="#00000000" />
+    <path
+        android:strokeColor="#7A5230"
+        android:strokeWidth="1.5"
+        android:pathData="M10,50 Q54,45 98,50"
+        android:fillColor="#00000000" />
+    <path
+        android:strokeColor="#7A5230"
+        android:strokeWidth="1.5"
+        android:pathData="M10,70 Q54,65 98,70"
+        android:fillColor="#00000000" />
+    <!-- Wood emoji-style log -->
+    <text
+        android:fontFamily="sans-serif"
+        android:textSize="52sp"
+        android:fillColor="#FFFFFF"
+        android:x="28dp"
+        android:y="72dp">🪵</text>
+</vector>
